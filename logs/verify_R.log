@@ -1,0 +1,16 @@
+feasibility+exact-sum OK for 217 rows
+R(n)>1 exactly at n=5,11 within table; R(5)=31/30, R(11)=4699/4620
+exact B&B agrees at n=5: R=1.033333333333333
+exact B&B agrees at n=11: R=1.017099567099567
+exact B&B agrees at n=30: R=0.957049882983143
+exact B&B agrees at n=50: R=0.954706796683219
+exact B&B agrees at n=80: R=0.964188816443276
+exact B&B agrees at n=100: R=0.958779158931439
+exact B&B agrees at n=120: R=0.960347814549619
+pair-formulation MILP agrees at n=100
+pair-formulation MILP agrees at n=200
+pair-formulation MILP agrees at n=500
+pair-formulation MILP agrees at n=1000
+negative control 1 (infeasible maximizer) correctly rejected
+negative control 2 (wrong fraction) correctly rejected
+PASS
