@@ -82,3 +82,11 @@ Requires Python 3.12, numpy, scipy (HiGHS). SHA256SUMS covers all files.
 Work authorized by David Balsa <davidbp87@gmail.com>, who did not
 personally check the mathematics. Produced with AI assistance:
 Muse (Meta) Spark 1.3. Not peer reviewed. Publication consent: yes.
+
+## Reviewer note (2026-12-27)
+
+The Erdős Problem a Day reviewer confirmed all 217 values, certifying
+the upper bounds independently with exact dual solutions, and
+suggested the table would be a good OEIS submission (numerators and
+denominators). That suggestion is the reviewer's, cited here; no OEIS
+submission is claimed.
